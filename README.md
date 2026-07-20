@@ -86,15 +86,15 @@ This project implements **two deep neural network architectures** for detecting 
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    INPUT: URL Features                       │
+│                    INPUT: URL Features                      │
 │              87 numerical features per URL                  │
 └─────────────────┬───────────────────────────────────────────┘
                   │
                   ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              DATA PREPROCESSING                              │
+│              DATA PREPROCESSING                             │
 │  • Drop URL column                                          │
-│  • Encode labels (legitimate=0, phishing=1)                │
+│  • Encode labels (legitimate=0, phishing=1)                 │
 │  • MinMaxScaler normalization                               │
 │  • Train/Test split (80/20)                                 │
 │  • Convert to PyTorch tensors                               │
@@ -118,7 +118,7 @@ This project implements **two deep neural network architectures** for detecting 
         │                    │
         ▼                    ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              TRAINING (100 Epochs)                           │
+│              TRAINING (100 Epochs)                          │
 │  • Optimizer: Adam (lr=0.001)                               │
 │  • Loss: Binary Cross Entropy (BCELoss)                     │
 │  • Batch Size: 32                                           │
@@ -127,7 +127,7 @@ This project implements **two deep neural network architectures** for detecting 
                   │
                   ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              OUTPUT: Classification                          │
+│              OUTPUT: Classification                         │
 │  • Prediction: 0 (legitimate) or 1 (phishing)               │
 │  • Confidence: Sigmoid probability                          │
 │  • Accuracy, Loss metrics                                   │
@@ -297,11 +297,11 @@ print("Phishing" if prediction.item() == 1 else "Legitimate")
 
 ### Key Insights
 
-- ✅ **Model 1** achieves higher accuracy (~96%) but has more parameters
-- ✅ **Model 2** is more efficient with fewer parameters and less overfitting risk
-- ✅ **BatchNorm + Dropout** effectively regularizes both models
-- ✅ **ReLU vs Tanh** — ReLU trains faster, Tanh is smoother
-- ✅ **100 epochs** sufficient for convergence with Adam optimizer
+- **Model 1** achieves higher accuracy (~96%) but has more parameters
+- **Model 2** is more efficient with fewer parameters and less overfitting risk
+- **BatchNorm + Dropout** effectively regularizes both models
+- **ReLU vs Tanh** — ReLU trains faster, Tanh is smoother
+- **100 epochs** sufficient for convergence with Adam optimizer
 
 ### Training Curves
 
@@ -333,22 +333,22 @@ phishing-detection-ai-security/
 ## 🎓 Concepts Covered
 
 ### Deep Learning
-- ✅ **MLP Architecture** — Multi-layer perceptron with hidden layers
-- ✅ **Activation Functions** — ReLU, Tanh, Sigmoid
-- ✅ **Regularization** — Dropout, Batch Normalization
-- ✅ **Binary Classification** — BCELoss with Sigmoid output
-- ✅ **Adam Optimizer** — Adaptive learning rate
+- **MLP Architecture** — Multi-layer perceptron with hidden layers
+- **Activation Functions** — ReLU, Tanh, Sigmoid
+- **Regularization** — Dropout, Batch Normalization
+- **Binary Classification** — BCELoss with Sigmoid output
+- **Adam Optimizer** — Adaptive learning rate
 
 ### Data Science
-- ✅ **Feature Engineering** — 87 URL-based features
-- ✅ **MinMax Scaling** — Normalize to [0, 1]
-- ✅ **Stratified Split** — Preserve class balance
-- ✅ **PyTorch DataLoader** — Batch processing
+- **Feature Engineering** — 87 URL-based features
+- **MinMax Scaling** — Normalize to [0, 1]
+- **Stratified Split** — Preserve class balance
+- **PyTorch DataLoader** — Batch processing
 
 ### AI Security
-- ✅ **Phishing Detection** — URL feature analysis
-- ✅ **Cybersecurity** — Malicious website identification
-- ✅ **Model Comparison** — Architecture evaluation
+- **Phishing Detection** — URL feature analysis
+- **Cybersecurity** — Malicious website identification
+- **Model Comparison** — Architecture evaluation
 
 ---
 
